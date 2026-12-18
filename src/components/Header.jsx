@@ -13,8 +13,8 @@ function Header(){
                 </div>
                 <nav className="nav-links">
                     <a href="#dashboard">Dashboard</a>
-                    <a  href="#">My Skills</a>
-                    <a href="#"> Study Timer</a>
+                    <a  href="#skill">My Skills</a>
+                    <a href="#timer"> Study Timer</a>
                 </nav>
             </header>
         </div>
